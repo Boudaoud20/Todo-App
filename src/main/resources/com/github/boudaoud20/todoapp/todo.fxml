@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.HBox?>
+<?import io.github.palexdev.materialfx.controls.MFXButton?>
+<?import javafx.scene.layout.Pane?>
+<?import io.github.palexdev.materialfx.controls.MFXComboBox?>
+<?import javafx.scene.control.ScrollPane?>
+<AnchorPane xmlns="http://javafx.com/javafx/23.0.1"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.github.boudaoud20.todoapp.controllers.Todo" styleClass="root">
+    <VBox AnchorPane.bottomAnchor="20" AnchorPane.leftAnchor="20" AnchorPane.rightAnchor="20" AnchorPane.topAnchor="20">
+        <HBox alignment="center">
+            <Label text="TODO LIST" styleClass="title"/>
+        </HBox>
+
+        <HBox>
+            <MFXButton text="Add Task" onAction="#addTaskButtonClicked" styleClass="addTask" prefHeight="40"/>
+            <Pane HBox.hgrow="ALWAYS"/>
+            <MFXComboBox prefHeight="30" promptText="All" fx:id="comboBox"/>
+        </HBox>
+        <ScrollPane fitToHeight="true" fitToWidth="true" hbarPolicy="NEVER" vbarPolicy="NEVER" VBox.vgrow="ALWAYS" styleClass="scroll-pane">
+            <VBox spacing="20" VBox.vgrow="ALWAYS" fx:id="vBox"/>
+
+        </ScrollPane>
+
+    </VBox>
+
+</AnchorPane>

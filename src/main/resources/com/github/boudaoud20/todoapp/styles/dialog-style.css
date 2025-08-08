@@ -1,0 +1,46 @@
+.dialog-pane {
+    -fx-padding: 20;
+    -fx-border-color: transparent;
+    fx-background-color: rgba(250, 247, 247, 0.76);
+}
+
+.dialog-text-field {
+    -fx-border-radius: 20;
+    -fx-background-radius: 20;
+    -fx-font-size: 18;
+    -fx-text-fill: #333;
+}
+
+.submit-button {
+    -fx-background-color: #6b46ff;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-text-fill: #ffffff;
+}
+
+.submit-button:hover {
+    -fx-background-color: #7655fa;
+}
+
+.cancel-button {
+    -fx-background-color: #424769;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-text-fill: #ffffff;
+}
+
+.cancel-button:hover {
+    -fx-background-color: #7077A1;
+}
+
+TextArea {
+    -fx-border-radius: 7;
+    -fx-background-radius: 7;
+    -fx-font-size: 18;
+    -fx-text-fill: #333;
+    -fx-border-color: #7c56ed;
+    -fx-border-width: 2;
+}
+TextArea:focused {
+    -fx-border-color: #7c56ed;
+}

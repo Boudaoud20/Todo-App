@@ -1,0 +1,44 @@
+MFXButton
+{
+    -fx-background-color: #6b46ff;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-text-fill: #ffffff;
+}
+MFXButton:hover
+{
+    -fx-background-color: #7655fa;
+}
+
+.title
+{
+    -fx-font-size: 20;
+    -fx-font-weight: bold;
+    -fx-text-fill: #000000;
+}
+.root
+{
+    fx-background-color: rgba(250, 247, 247, 0.77);
+}
+.scroll-pane
+{
+    fx-padding: 20;
+    -fx-border-color: transparent;
+    -fx-background-color: transparent;
+}
+.task-card
+{
+    -fx-background-color: #ffffff;
+    -fx-border-color: transparent;
+    -fx-border-radius: 20;
+    -fx-background-radius: 20;
+}
+.timestamp
+{
+    -fx-text-fill: #999999;
+}
+HBox
+{
+    -fx-padding: 20;
+}
+

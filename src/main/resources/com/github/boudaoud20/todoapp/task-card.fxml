@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<?import io.github.palexdev.materialfx.controls.MFXButton?>
+<HBox xmlns="http://javafx.com/javafx/23.0.1"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.github.boudaoud20.todoapp.controllers.TaskCard" spacing="20" styleClass="task-card"
+>
+    <VBox HBox.hgrow="ALWAYS" spacing="5">
+        <Label  fx:id="taskName"/>
+        <Label fx:id="taskTimeStamp"  styleClass="timestamp"/>
+    </VBox>
+    <Pane HBox.hgrow="ALWAYS"/>
+    <Label  fx:id="taskStatus" prefWidth="100"/>
+    <MFXButton text="view" onAction="#handleViewTask"/>
+</HBox>

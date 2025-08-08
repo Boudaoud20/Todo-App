@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+
+<?import javafx.scene.control.Label?>
+<?import io.github.palexdev.materialfx.controls.MFXTextField?>
+<?import javafx.scene.control.TextArea?>
+<?import io.github.palexdev.materialfx.controls.MFXButton?>
+<?import io.github.palexdev.materialfx.controls.MFXComboBox?>
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.github.boudaoud20.todoapp.controllers.TaskViewDialog"
+      prefHeight="400.0" prefWidth="450.0" spacing="10" alignment="CENTER" styleClass="dialog-pane">
+    <Label text="View task"/>
+
+    <MFXTextField floatingText="Task Title" fx:id="textField" prefWidth="400" styleClass="dialog-text-field"/>
+    <Label text="Task Description"/>
+    <TextArea wrapText="true" fx:id="textArea" prefWidth="400"/>
+    <MFXComboBox floatingText="select status" fx:id="comboBox"/>
+    <HBox spacing="10">
+        <Pane HBox.Hgrow="ALWAYS"/>
+        <MFXButton text="Modify ✏" styleClass="modify-button" fx:id="modifyButton"/>
+        <MFXButton fx:id="delete" text="DEL"/>
+        <MFXButton text="Cancel" onAction="#cancelButtonClicked" styleClass="cancel-button"/>
+
+    </HBox>
+
+</VBox>
